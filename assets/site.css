@@ -108,7 +108,7 @@ h1 span{display:block;color:var(--cobalt)}
 
 /* --- фото в шапке --- */
 .hero__photo{position:relative}
-.hero__pin{position:absolute;width:40%;left:-22%;bottom:-14%;transform:rotate(-7deg);border:8px solid #fff;box-shadow:0 14px 30px rgba(29,36,51,.2);aspect-ratio:3/4;object-fit:cover}
+.hero__photo .hero__pin{position:absolute;width:32%;right:-14%;bottom:12%;transform:rotate(7deg);border:8px solid #fff;box-shadow:0 14px 30px rgba(29,36,51,.2);aspect-ratio:3/4;object-fit:cover}
 
 /* --- горы --- */
 .two--mt{grid-template-columns:1fr 1fr}
@@ -155,6 +155,6 @@ h1 span{display:block;color:var(--cobalt)}
   .two--mt{grid-template-columns:1fr}
   .peaks{grid-template-columns:1fr 1fr}
   .cols3,.cards{grid-template-columns:1fr}
-  .hero__pin{left:-2%;width:36%;bottom:-8%}
+  .hero__photo .hero__pin{right:2%;width:30%;bottom:16%}
   .masonry{columns:2 140px}
 }
