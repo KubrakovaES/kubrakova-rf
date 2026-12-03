@@ -158,3 +158,16 @@ h1 span{display:block;color:var(--cobalt)}
   .hero__photo .hero__pin{right:2%;width:30%;bottom:16%}
   .masonry{columns:2 140px}
 }
+
+/* --- публикации --- */
+.pubs{margin-top:clamp(56px,7vw,96px);scroll-margin-top:80px}
+.pubs h3{font-size:2.2rem}
+.pubs__lead{color:var(--muted)}
+.pub{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:0;background:#fff;border-radius:16px;padding:8px 28px}
+.pub li{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.pub li:last-child{border-bottom:0}
+.pub__y{font:600 1.3rem var(--display);color:var(--teal)}
+.pub b{display:block;font-weight:600;color:var(--ink);line-height:1.4;margin-bottom:4px}
+.pub i{display:block;font-style:normal;color:var(--cobalt);font-size:.88rem}
+.pub div>span{display:block;color:var(--muted);font-size:.86rem;line-height:1.5}
+@media (max-width:600px){.pub{padding:4px 16px}.pub li{grid-template-columns:1fr;gap:2px}}
