@@ -243,8 +243,21 @@
 }
 </script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon.ico" sizes="any"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114900381', 'ym');
+
+    ym(114900381, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
 </head>
 <body>
+<noscript><div><img src="https://mc.yandex.ru/watch/114900381" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <a class="skip" href="#main">Перейти к содержанию</a>
 
 <header class="top">
@@ -670,5 +683,12 @@
   </div>
 </footer>
 <script src="assets/lb.js" defer></script>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||!window.ym)return;var h=a.href;
+if(h.indexOf('fizika-kubrakova.ru')>-1)ym(114900381,'reachGoal','to_tutor');
+else if(/vk\.(ru|com)\//.test(h))ym(114900381,'reachGoal','to_vk');
+else if(/t\.me\//.test(h))ym(114900381,'reachGoal','to_telegram');
+else if(/youtube\.com/.test(h))ym(114900381,'reachGoal','to_youtube');});
+</script>
 </body>
 </html>
