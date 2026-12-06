@@ -11,3 +11,7 @@
 - Личная страница ВКонтакте: https://vk.ru/kubrakovaes
 - Занятия по физике и информатике (ЕГЭ, ОГЭ): https://fizika-kubrakova.ru/
 - Канал «МегаФИЗИКА»: https://t.me/megafizika1
+
+## Полная версия
+
+- [llms-full.txt](https://xn--80aabf1bc2anz.xn--p1ai/llms-full.txt): полный текст сайта в Markdown
